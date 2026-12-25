@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @danibot5.
-- 👀 I’m interested in coding, Fortnite, Tennis and mostly Astrophysics.
+- 👀 I’m interested in coding, Fortnite, Basketball, Tennis and Astrophysics.
 - 🌱 I’m currently learning JS and C#.
-- 📫 @danislav.ivanov.highschool@buditel.bg
 - ⚡ Fun fact: I'm the best fighter in Fortnite in my own country Bulgaria 🇧🇬
 
 <!---
